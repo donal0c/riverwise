@@ -1,0 +1,26 @@
+{
+  "name": "riverwise",
+  "version": "0.2.0",
+  "description": "Six-handed practice poker with a conversational coach",
+  "scripts": {
+    "test": "node build.mjs && node tmp/test.cjs",
+    "start": "node build.mjs && node server.mjs"
+  },
+  "dependencies": {
+    "@dicebear/core": "^9.4.3",
+    "@dicebear/personas": "^9.4.3",
+    "@fontsource/dm-sans": "^6.0.0",
+    "@fontsource/fraunces": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "lucide": "^1.96.0",
+    "phe": "^0.6.0",
+    "poker-ts": "^1.5.0",
+    "pokersolver": "^2.1.4",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "pngjs": "^7.0.0"
+  },
+  "private": true
+}
